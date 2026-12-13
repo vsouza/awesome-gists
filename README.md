@@ -84,6 +84,7 @@ Most used services to deploy, and host your applications.
 * [Automatically update your CloudFlare DNS record to the IP, Dynamic DNS](https://gist.github.com/larrybolt/6295160)
 * [CloudFlare DNS records updater](https://gist.github.com/gentlecat/3149751)
 * [CloudFlare command-line DNS management shell script](https://gist.github.com/jaytaylor/6273175)
+* [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 25.9M+ structured CSV datasets across 182+ families and 56 native languages via REST API and MCP.
 
 ## Terminal
 
